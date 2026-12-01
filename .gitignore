@@ -1,0 +1,12 @@
+# Private keys and private-key containers
+*.key
+*.pem.key
+*-key.pem
+*_key.pem
+*private*.pem
+*.p8
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_ed25519
